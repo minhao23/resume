@@ -1,0 +1,4 @@
+# Optional PDF rendering and integration verification (Python 3.12+).
+rendercv[full]==2.8
+# PDF text and page inspection only; not required to render.
+pypdf==7.4.2

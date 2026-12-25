@@ -1,0 +1,371 @@
+{
+  "version": 1,
+  "job": {
+    "kind": "file",
+    "status": "supplied",
+    "reference": "examples/job.example.txt",
+    "title": "Backend Engineer, Reliability",
+    "employer": "Kite Harbor Systems",
+    "retrieved_at": null
+  },
+  "requirements": [
+    {
+      "id": "r_python_api",
+      "text": "Experience building Python REST APIs.",
+      "category": "mandatory",
+      "critical": false,
+      "keywords": [
+        "Python",
+        "REST API"
+      ],
+      "status": "supported",
+      "evidence_ids": [
+        "acc_returns_api"
+      ],
+      "rationale": "The source documents a Python REST API built with FastAPI at Marble Finch Labs. Repeated mentions in the posting do not add another requirement."
+    },
+    {
+      "id": "r_postgres",
+      "text": "Experience tuning PostgreSQL queries.",
+      "category": "mandatory",
+      "critical": false,
+      "keywords": [
+        "PostgreSQL"
+      ],
+      "status": "supported",
+      "evidence_ids": [
+        "acc_refund_query"
+      ],
+      "rationale": "The source documents a PostgreSQL query rewrite and index; the measured latency change was in a staging load test."
+    },
+    {
+      "id": "r_kubernetes",
+      "text": "Hands-on experience operating production Kubernetes workloads.",
+      "category": "mandatory",
+      "critical": true,
+      "keywords": [
+        "Kubernetes"
+      ],
+      "status": "not_evidenced",
+      "evidence_ids": [],
+      "rationale": "The local Docker project is not evidence of orchestrating production workloads or using Kubernetes."
+    },
+    {
+      "id": "r_authorization",
+      "text": "Current authorization to work in Singapore without employer sponsorship.",
+      "category": "mandatory",
+      "critical": true,
+      "keywords": [
+        "work authorization"
+      ],
+      "status": "unknown",
+      "evidence_ids": [],
+      "rationale": "The master lists Singapore as a location, not the candidate's current authorization or sponsorship needs. Ask the user to confirm."
+    },
+    {
+      "id": "r_pytest",
+      "text": "Experience writing integration tests with pytest.",
+      "category": "preferred",
+      "critical": false,
+      "keywords": [
+        "pytest"
+      ],
+      "status": "supported",
+      "evidence_ids": [
+        "acc_returns_ci"
+      ],
+      "rationale": "The returns accomplishment documents pytest integration tests for duplicate requests."
+    },
+    {
+      "id": "r_redis",
+      "text": "Familiarity with Redis caching. A small project or lab is fine.",
+      "category": "preferred",
+      "critical": false,
+      "keywords": [
+        "Redis"
+      ],
+      "status": "supported",
+      "evidence_ids": [
+        "acc_redis_cache"
+      ],
+      "rationale": "The posting accepts lab experience, and the master documents Redis caching and expiry tests on a local mock service. This does not establish production Redis experience."
+    },
+    {
+      "id": "r_ci",
+      "text": "Maintain continuous integration for backend tests on pull requests.",
+      "category": "responsibility",
+      "critical": false,
+      "keywords": [
+        "continuous integration"
+      ],
+      "status": "supported",
+      "evidence_ids": [
+        "acc_returns_ci"
+      ],
+      "rationale": "The returns tests ran in GitHub Actions on every pull request; this supports backend test CI without claiming broader CI ownership."
+    },
+    {
+      "id": "r_on_call",
+      "text": "Participate in the production on-call rotation and investigate incidents.",
+      "category": "responsibility",
+      "critical": false,
+      "keywords": [
+        "production on-call"
+      ],
+      "status": "partial",
+      "evidence_ids": [
+        "acc_returns_triage"
+      ],
+      "rationale": "Log-based investigation and written triage steps transfer to incident response, but they were for staging. Neither production incident response nor a rotation is documented."
+    },
+    {
+      "id": "r_team_context",
+      "text": "Join a small reliability team in Singapore that partners with product engineers on an internal order reconciliation service.",
+      "category": "context",
+      "critical": false,
+      "keywords": [],
+      "status": "not_evidenced",
+      "evidence_ids": [],
+      "rationale": "This describes the hiring team's scope, not a qualification to score or a candidate fact to copy."
+    }
+  ],
+  "provenance": [
+    {
+      "target": "/cv/name",
+      "parent_id": null,
+      "evidence_ids": [
+        "derived_d0698dc57be647bdadef50e6"
+      ],
+      "requirement_ids": []
+    },
+    {
+      "target": "/cv/email",
+      "parent_id": null,
+      "evidence_ids": [
+        "derived_339e4b5ced4596acec37f4a4"
+      ],
+      "requirement_ids": []
+    },
+    {
+      "target": "/cv/location",
+      "parent_id": null,
+      "evidence_ids": [
+        "derived_5b01cda57be8e294a4c4b3d3"
+      ],
+      "requirement_ids": []
+    },
+    {
+      "target": "/cv/sections/Experience/0",
+      "parent_id": "exp_marble_finch",
+      "evidence_ids": [
+        "exp_marble_finch"
+      ],
+      "requirement_ids": []
+    },
+    {
+      "target": "/cv/sections/Experience/0/highlights/0",
+      "parent_id": "exp_marble_finch",
+      "evidence_ids": [
+        "acc_returns_api"
+      ],
+      "requirement_ids": [
+        "r_python_api"
+      ]
+    },
+    {
+      "target": "/cv/sections/Experience/0/highlights/1",
+      "parent_id": "exp_marble_finch",
+      "evidence_ids": [
+        "acc_refund_query"
+      ],
+      "requirement_ids": [
+        "r_postgres"
+      ]
+    },
+    {
+      "target": "/cv/sections/Experience/0/highlights/2",
+      "parent_id": "exp_marble_finch",
+      "evidence_ids": [
+        "acc_returns_ci"
+      ],
+      "requirement_ids": [
+        "r_pytest",
+        "r_ci"
+      ]
+    },
+    {
+      "target": "/cv/sections/Experience/0/highlights/3",
+      "parent_id": "exp_marble_finch",
+      "evidence_ids": [
+        "acc_returns_triage"
+      ],
+      "requirement_ids": []
+    },
+    {
+      "target": "/cv/sections/Experience/1",
+      "parent_id": "exp_lantern_quay",
+      "evidence_ids": [
+        "exp_lantern_quay"
+      ],
+      "requirement_ids": []
+    },
+    {
+      "target": "/cv/sections/Experience/1/highlights/0",
+      "parent_id": "exp_lantern_quay",
+      "evidence_ids": [
+        "acc_ingestion_retries"
+      ],
+      "requirement_ids": []
+    },
+    {
+      "target": "/cv/sections/Experience/1/highlights/1",
+      "parent_id": "exp_lantern_quay",
+      "evidence_ids": [
+        "acc_ingestion_logs"
+      ],
+      "requirement_ids": []
+    },
+    {
+      "target": "/cv/sections/Projects/0",
+      "parent_id": "proj_queue_replay",
+      "evidence_ids": [
+        "proj_queue_replay"
+      ],
+      "requirement_ids": []
+    },
+    {
+      "target": "/cv/sections/Projects/0/highlights/0",
+      "parent_id": "proj_queue_replay",
+      "evidence_ids": [
+        "acc_replay_tool"
+      ],
+      "requirement_ids": []
+    },
+    {
+      "target": "/cv/sections/Projects/0/highlights/1",
+      "parent_id": "proj_queue_replay",
+      "evidence_ids": [
+        "acc_replay_containers"
+      ],
+      "requirement_ids": []
+    },
+    {
+      "target": "/cv/sections/Education/0",
+      "parent_id": "edu_cedar_signal",
+      "evidence_ids": [
+        "edu_cedar_signal"
+      ],
+      "requirement_ids": []
+    },
+    {
+      "target": "/cv/sections/Skills/0",
+      "parent_id": null,
+      "evidence_ids": [
+        "derived_10517c44caf78c284b6bd8b3"
+      ],
+      "requirement_ids": []
+    },
+    {
+      "target": "/cv/sections/Skills/1",
+      "parent_id": null,
+      "evidence_ids": [
+        "derived_51135101f9b260c7a288af41",
+        "derived_034faa57a41741ba3534cb39"
+      ],
+      "requirement_ids": []
+    }
+  ],
+  "omissions": [
+    {
+      "requirement_id": "r_redis",
+      "reason": "Excluded Catalog Cache Lab and Redis from the draft: brief local caching is supported, but the selected queue replay project gives more directly relevant reliability evidence. The full-master fit still counts Redis."
+    }
+  ],
+  "warnings": [
+    "Current work authorization without sponsorship is a critical unknown; confirm directly rather than inferring from location.",
+    "No evidence of production Kubernetes operations was found in either master format; Docker was only used in the local lab."
+  ],
+  "uncertainties": [
+    "The candidate's current authorization and sponsorship needs were not provided.",
+    "The source documents staging triage but does not establish production incident response or primary on-call experience."
+  ],
+  "semantic_audit": "completed",
+  "master": {
+    "source": "examples/master.example.yaml",
+    "source_format": "structured",
+    "sha256": "a65cd6623b230ac4a24d7e8abb5360419ef090c8071f1646ce379bcf2bd65f96",
+    "warnings": []
+  },
+  "candidate_match": {
+    "score": 63.89,
+    "tier": "partial",
+    "weights": {
+      "r_python_api": 3.0,
+      "r_postgres": 3.0,
+      "r_kubernetes": 3.0,
+      "r_authorization": 3.0,
+      "r_pytest": 2.0,
+      "r_redis": 2.0,
+      "r_ci": 1.0,
+      "r_on_call": 1.0,
+      "r_team_context": 0
+    },
+    "critical_gaps": [
+      "r_kubernetes",
+      "r_authorization"
+    ],
+    "unknown_requirements": [
+      "r_authorization"
+    ]
+  },
+  "resume_coverage": {
+    "score": 80.0,
+    "represented": [
+      "r_python_api",
+      "r_postgres",
+      "r_pytest",
+      "r_ci"
+    ],
+    "omitted": [
+      "r_redis"
+    ],
+    "covered_keywords": [
+      "Python",
+      "REST API",
+      "PostgreSQL",
+      "pytest",
+      "continuous integration"
+    ],
+    "unrepresented_keywords": [
+      "Redis"
+    ],
+    "unsupported_keywords": [
+      "Kubernetes",
+      "work authorization",
+      "production on-call"
+    ]
+  },
+  "line_estimate": {
+    "estimated_lines": 35,
+    "target_min": 55,
+    "soft_max": 70,
+    "status": "below_target",
+    "header_lines": 2,
+    "heading_lines": 4,
+    "entry_lines": 10,
+    "highlight_lines": 15,
+    "spacing_lines": 4
+  },
+  "validation": {
+    "evidence": "passed",
+    "structure": "passed",
+    "report_sections": "passed",
+    "semantic_audit": "completed",
+    "rendercv": "not_run"
+  },
+  "rendercv_files": {},
+  "artifact_hashes": {
+    "tailored_data_sha256": "8c2ff5d011d26d11fab57ccf05d35fa05ce1399a13f35f2d35ed0ac97806ab4d",
+    "match_report_sha256": "34222e3a59a903473c73ca1f604fb4434936065b667b7c2727d4f8669bb61561"
+  }
+}

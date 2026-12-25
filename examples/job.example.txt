@@ -1,0 +1,22 @@
+Kite Harbor Systems — Backend Engineer, Reliability
+Fictional job posting for the Jobmaxxer example
+
+Join a small reliability team in Singapore that partners with product engineers
+on an internal order reconciliation service.
+
+Required
+- Experience building Python REST APIs.
+- Experience tuning PostgreSQL queries.
+- Hands-on experience operating production Kubernetes workloads.
+- Current authorization to work in Singapore without employer sponsorship.
+
+Preferred
+- Experience writing integration tests with pytest.
+- Familiarity with Redis caching. A small project or lab is fine.
+
+Responsibilities
+- Maintain continuous integration for backend tests on pull requests.
+- Participate in the production on-call rotation and investigate incidents.
+
+You'll work on Python REST APIs alongside product engineers and help make
+backend releases easier to diagnose.

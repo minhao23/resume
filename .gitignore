@@ -1,0 +1,46 @@
+# Local configuration, resumes, application data and generated files
+jobmaxx.yaml
+master.yaml
+master.yml
+master.md
+master.txt
+master.private.*
+rendercv_master.yaml
+rendercv_master.yml
+/private/
+/resumes/
+/applications/
+/output/
+/dist/
+/build/
+rendercv_output/
+assessment.json
+analysis.json
+match_report.md
+tailored.yaml
+resume.pdf
+!/examples/assessment.json
+!/examples/expected/analysis.json
+!/examples/expected/match_report.md
+!/examples/expected/tailored.yaml
+!/tests/fixtures/rendercv/tailored.yaml
+
+# Environments and Python tooling
+.env
+.env.*
+!.env.example
+.venv*/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage*
+htmlcov/
+
+# Other local artifacts and secrets
+.DS_Store
+*.pem
+*.key

@@ -1,0 +1,29 @@
+# Copy to jobmaxx.yaml. Paths in this file are relative to its directory.
+version: 1
+ascend:
+  target_lines:
+    min: 55
+    max: 70
+    wrap_columns: 88
+    bullet_indent: 4
+    section_gap: 1
+    entry_gap: 0
+  max_bullets_per_experience: 4
+  max_bullets_per_project: 3
+  section_priority: [experience, projects, education, skills]
+  match:
+    weights:
+      mandatory: 3
+      preferred: 2
+      responsibility: 1
+    partial_credit: 0.5
+    strong_threshold: 80
+    partial_threshold: 50
+  emit_analysis_json: true
+  emit_match_report: true
+topdf:
+  rendercv:
+    design_file: null
+    settings_file: null
+  generate_pdf: true
+  output_dir: ./output

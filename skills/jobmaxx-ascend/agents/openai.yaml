@@ -1,0 +1,4 @@
+interface:
+  display_name: "Jobmaxxer"
+  short_description: "Tailor a resume with verifiable evidence"
+  default_prompt: "Use $jobmaxx-ascend to tailor my master resume for this job and explain any evidence gaps."

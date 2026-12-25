@@ -1,0 +1,55 @@
+# Fully synthetic legacy master. This longer RenderCV file is an import source, not the tailored draft.
+cv:
+  name: Morgan Vale
+  email: morgan.vale@example.com
+  location: Singapore
+  sections:
+    Experience:
+      - company: Marble Finch Labs
+        position: Backend Engineer
+        location: Singapore
+        start_date: '2024-07'
+        end_date: '2026-10'
+        highlights:
+          - Built a Python REST API with FastAPI for the internal returns tool, exposing order lookup and refund status to support staff.
+          - Added a PostgreSQL index and rewrote a refund lookup query, cutting p95 latency from 250 ms to 180 ms in a staging load test.
+          - Added pytest integration tests for duplicate refund requests and ran them in GitHub Actions on every pull request.
+          - Investigated intermittent refund failures in staging using request logs and documented triage steps for the support handoff.
+          - Recorded four walk-throughs of the returns tool for the customer support training library.
+      - company: Lantern Quay Cooperative
+        position: Software Engineering Intern
+        start_date: '2023-05'
+        end_date: '2023-08'
+        highlights:
+          - Added retry handling and validation for malformed rows in a Python inventory import job used by the operations team.
+          - Logged the file name and row number for rejected imports so operators could correct failed records without reprocessing valid rows.
+          - Updated product catalog pages and checked their keyboard navigation before release.
+    Projects:
+      - name: Queue Replay Lab
+        date: '2026'
+        highlights:
+          - Built a Python command-line tool to replay sample queue messages and reproduce retry behavior on a local development machine.
+          - Packaged the replay tool and a local worker in Docker so contributors could run repeatable failure scenarios.
+      - name: Catalog Cache Lab
+        date: '2025'
+        highlights:
+          - Added a Redis cache with a 60-second TTL to a local mock catalog service and tested cache hits and expiry with sample data.
+      - name: Community Timetable Exporter
+        date: '2024'
+        highlights:
+          - Built a JavaScript utility to export a volunteer group's class schedule to calendar files.
+    Education:
+      - institution: Cedar Signal Institute
+        area: Computer Science
+        degree: BSc
+        start_date: '2019-08'
+        end_date: '2023-05'
+        highlights:
+          - Transcribed interviews for a digital-history course and built a searchable class archive.
+    Skills:
+      - label: Languages
+        details: Python, SQL, JavaScript
+      - label: Backend
+        details: FastAPI, PostgreSQL, Redis
+      - label: Tools
+        details: pytest, GitHub Actions, Docker

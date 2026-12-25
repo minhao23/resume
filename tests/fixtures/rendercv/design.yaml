@@ -1,0 +1,5 @@
+design:
+  theme: classic
+  page:
+    size: a4
+    show_top_note: true

@@ -1,0 +1,40 @@
+cv:
+  name: Morgan Vale
+  email: morgan.vale@example.com
+  location: Singapore
+  sections:
+    Experience:
+      - company: Marble Finch Labs
+        position: Backend Engineer
+        location: Singapore
+        start_date: '2024-07'
+        end_date: '2026-10'
+        highlights:
+          - Built a Python REST API with FastAPI to give support staff order lookup and refund status in the internal returns tool.
+          - Cut p95 refund lookup latency from 250 ms to 180 ms in a staging load test by adding a PostgreSQL index and rewriting the query.
+          - Added pytest integration tests for duplicate refund requests and ran them in continuous integration with GitHub Actions on every pull request.
+          - Investigated intermittent refund failures using staging request logs and documented triage steps for the support handoff.
+      - company: Lantern Quay Cooperative
+        position: Software Engineering Intern
+        start_date: '2023-05'
+        end_date: '2023-08'
+        highlights:
+          - Added retry handling and malformed-row validation to a Python inventory import job used by operations.
+          - Logged file names and row numbers for rejected imports so operators could correct failures without reprocessing valid rows.
+    Projects:
+      - name: Queue Replay Lab
+        date: '2026'
+        highlights:
+          - Built a Python command-line tool to replay sample queue messages and reproduce retries locally.
+          - Packaged the tool and a local worker in Docker for repeatable failure scenarios.
+    Education:
+      - institution: Cedar Signal Institute
+        area: Computer Science
+        degree: BSc
+        start_date: '2019-08'
+        end_date: '2023-05'
+    Skills:
+      - label: Languages
+        details: Python, SQL
+      - label: Backend and tooling
+        details: FastAPI, PostgreSQL, pytest, GitHub Actions, Docker
